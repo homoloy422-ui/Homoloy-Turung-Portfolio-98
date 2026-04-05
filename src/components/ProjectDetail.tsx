@@ -239,7 +239,6 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({ project, onBack }) => {
                   <div key={idx} className={`flex flex-col ${idx % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'} gap-12 items-center`}>
                     <div className="flex-1">
                       <h3 className="text-3xl font-bold text-[#FF6B00] mb-6">{feature.title}</h3>
-                      <p className="text-xl text-gray-600 leading-relaxed">{feature.description}</p>
                     </div>
                     {feature.imageUrl && (
                       <div className="flex-1 w-full max-w-md">
