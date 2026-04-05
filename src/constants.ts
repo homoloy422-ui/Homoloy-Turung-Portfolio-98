@@ -187,23 +187,25 @@ export const PROJECTS: Project[] = [
       {
         title: 'Digital-First Ordering Platform',
         description: 'User-centric ordering with intuitive navigation and real-time checkout, optimized for mobile users.',
-        imageUrl: 'https://interested-chocolate-mohsyd9dh3.edgeone.app/Untitled%20(18).png'
+        imageUrl: 'https://spotless-silver-atlpwitgp8.edgeone.app/hoychoy4.png'
       },
       {
         title: 'Bold Visual Identity',
         description: 'Youth-oriented design linked to "Order, Chorus Flavor & Good Vibes" brand identity, using high-contrast colors.',
-        imageUrl: 'https://quiet-lavender-segrk32wba.edgeone.app/Untitled%20(12).png',
-        imageScale: 1.1
+        imageUrl: 'https://tropical-jade-fg3pysdfsl.edgeone.app/hoychoy%201.png',
+        imageScale: 0.85
       },
       {
         title: 'Home Delivery & Reservations',
         description: 'Integrated delivery tracking and table reservation systems for a complete dining experience.',
-        imageUrl: 'https://grumpy-coral-rwihwjn0d6.edgeone.app/Untitled%20(17).png'
+        imageUrl: 'https://top-harlequin-rkhqrdudqp.edgeone.app/hoychoy2.png'
       },
       {
         title: 'Comprehensive Admin Dashboard',
         description: 'Order tracking, menu updates, and inventory management with business analytics for the cafe owner.',
-        imageUrl: 'https://decent-red-iaqiijuqch.edgeone.app/Untitled%20(21).png'
+        imageUrl: 'https://precise-plum-zy93qy7yfy.edgeone.app/hoychoy3.png',
+        aspectRatio: '16/9',
+        imageScale: 1.0
       }
     ],
     storyboarding: {

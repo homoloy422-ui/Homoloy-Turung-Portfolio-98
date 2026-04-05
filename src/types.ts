@@ -21,7 +21,7 @@ export interface Project {
   solution?: string[];
   process?: { step: string; title: string; description: string }[];
   processFlows?: string[][];
-  features?: { title: string; description: string; imageUrl?: string; imageScale?: number }[];
+  features?: { title: string; description: string; imageUrl?: string; imageScale?: number; objectFit?: 'cover' | 'contain'; aspectRatio?: string }[];
   outcomes?: string[];
   screens?: string[];
   originalScreens?: string[];

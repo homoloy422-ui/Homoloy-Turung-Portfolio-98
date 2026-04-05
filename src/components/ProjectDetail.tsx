@@ -238,20 +238,21 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({ project, onBack }) => {
                 {project.features.map((feature, idx) => (
                   <div key={idx} className={`flex flex-col ${idx % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'} gap-12 items-center`}>
                     <div className="flex-1">
-                      <h3 className="text-3xl font-bold text-[#FF6B00] mb-6">{feature.title}</h3>
+                      <h3 className="text-3xl font-bold text-[#FF6B00]">{feature.title}</h3>
                     </div>
                     {feature.imageUrl && (
-                      <div className="flex-1 w-full max-w-md">
+                      <div className={`flex-1 w-full ${feature.aspectRatio && feature.aspectRatio !== '9/16' ? 'max-w-2xl' : 'max-w-md'}`}>
                         <motion.div
                           initial={{ opacity: 0, scale: 0.9 }}
                           whileInView={{ opacity: 1, scale: 1 }}
                           viewport={{ once: true }}
-                          className="aspect-[9/16] rounded-3xl overflow-hidden"
+                          className="rounded-3xl overflow-hidden"
+                          style={{ aspectRatio: feature.aspectRatio || '9/16' }}
                         >
                           <img
                             src={feature.imageUrl}
                             alt={feature.title}
-                            className="w-full h-full object-cover"
+                            className={`w-full h-full ${feature.objectFit === 'contain' ? 'object-contain bg-gray-50' : 'object-cover'}`}
                             style={{ transform: `scale(${feature.imageScale || 0.9})` }}
                             referrerPolicy="no-referrer"
                           />
